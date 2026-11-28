@@ -3,18 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NORDGRUND Bau GmbH – Erdbau, Tiefbau, Kanalbau &amp; Asphalt</title>
-<meta name="description" content="NORDGRUND Bau GmbH: Erdarbeiten, Baugruben, Kanal- und Leitungsbau, Erschließung, Straßen- und Asphaltbau. Eigener Maschinenpark, präqualifiziert, termintreu.">
+<!-- SEO: the production URL https://www.median-bau.de/ is used below and in CONFIG.siteUrl, robots.txt and sitemap.xml – change all four if the domain differs. -->
+<title>Median Bau GmbH – Erdbau, Tiefbau &amp; Asphalt in Wiesbaden</title>
+<meta name="description" content="Median Bau GmbH aus Wiesbaden: Erdarbeiten, Baugruben, Kanal- und Leitungsbau, Erschließung, Straßen- und Asphaltbau im Rhein-Main-Gebiet. Eigener Maschinenpark, termintreu.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.median-bau.de/">
+<meta name="application-name" content="Median">
+<meta name="apple-mobile-web-app-title" content="Median">
 <meta name="theme-color" content="#9ea29f">
 <meta property="og:type" content="website">
-<meta property="og:title" content="NORDGRUND Bau GmbH – Wir bereiten den Grund, auf dem andere bauen.">
-<meta property="og:description" content="Erdbau, Baugruben, Kanalbau, Erschließung und Asphalt aus einer Hand – mit eigenem Maschinenpark.">
-<meta property="og:image" content="assets/img/feat-main@2x.webp">
+<meta property="og:site_name" content="Median">
+<meta property="og:url" content="https://www.median-bau.de/">
+<meta property="og:title" content="Median Bau GmbH – Wir bereiten den Grund, auf dem andere bauen.">
+<meta property="og:description" content="Median: Erdbau, Baugruben, Kanalbau, Erschließung und Asphalt aus einer Hand – mit eigenem Maschinenpark.">
+<meta property="og:image" content="https://www.median-bau.de/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Median Bau GmbH – Baustelle mit eigenem Maschinenpark">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<!-- Static structured data (readable without JavaScript). WebSite.name is what Google shows as the site name in results. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.median-bau.de/#website",
+      "url": "https://www.median-bau.de/",
+      "name": "Median",
+      "alternateName": ["Median Bau", "Median Bau GmbH", "median-bau.de"],
+      "inLanguage": "de-DE",
+      "publisher": { "@id": "https://www.median-bau.de/#organization" }
+    },
+    {
+      "@type": "GeneralContractor",
+      "@id": "https://www.median-bau.de/#organization",
+      "name": "Median Bau GmbH",
+      "alternateName": ["Median", "Median Bau"],
+      "legalName": "Median Bau GmbH",
+      "url": "https://www.median-bau.de/",
+      "logo": "https://www.median-bau.de/assets/logo-512.png",
+      "image": "https://www.median-bau.de/assets/img/og-image.jpg",
+      "description": "Median Bau GmbH: Erdbau, Baugruben, Kanal- und Leitungsbau, Erschließung sowie Straßen- und Asphaltbau im Rhein-Main-Gebiet.",
+      "telephone": "+49 611 000 000",
+      "email": "info@median-bau.de",
+      "address": { "@type": "PostalAddress", "streetAddress": "Musterstraße 12", "postalCode": "65189", "addressLocality": "Wiesbaden", "addressCountry": "DE" },
+      "sameAs": []
+    }
+  ]
+}
+</script>
 <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/hero-machine.webp" as="image" imagesrcset="assets/img/hero-machine.webp 1x, assets/img/hero-machine@2x.webp 2x">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239ea29f'/%3E%3Crect x='7' y='10' width='18' height='2.4' fill='%23000'/%3E%3Crect x='7' y='15' width='13' height='2.4' fill='%23000'/%3E%3Crect x='7' y='20' width='8' height='2.4' fill='%23000'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 /* =========================================================================
@@ -157,6 +203,7 @@ html.js .loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:cen
 .hdr.is-hidden{transform:translateY(-101%)}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{display:inline-flex;align-items:center;gap:12px;font-weight:500;font-size:17px;letter-spacing:.06em}
+.logo [data-brand],.wordmark{text-transform:uppercase}
 .logo svg{width:30px;height:30px;flex:none}
 .logo small{display:block;font-size:11px;letter-spacing:.14em;font-weight:400;line-height:1.2;margin-top:2px}
 .nav ul{display:flex;gap:clamp(16px,2vw,32px);font-size:16px}
@@ -187,7 +234,9 @@ html.nav-open .mnav{visibility:visible;transform:none;transition:transform .8s v
 /* ---------- Hero ---------- */
 .hero{position:relative;height:100vh;height:100svh;min-height:640px;background:var(--gun);overflow:hidden;color:var(--ink)}
 .hero-in{position:relative;z-index:3;padding-top:calc(var(--hdr-h) + 5vh)}
-.hero h1{max-width:11.5em}
+.hero h1{font-size:inherit;font-weight:inherit}
+.hero h1 .t-display{display:block;max-width:11.5em}
+.hero-kick{display:block;margin-bottom:20px;font-weight:400}
 .hero-btn{margin-top:40px}
 .hero-meta{display:flex;flex-direction:column;gap:12px;padding-top:12px}
 .hero-meta p{border-top:1px solid var(--ink);padding-top:12px}
@@ -504,7 +553,7 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
 
 <div class="loader" id="loader" aria-hidden="true">
   <div class="loader-in">
-    <span class="logo" style="color:#fff"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="5.5" fill="none" stroke="currentColor"/><rect x="7" y="10" width="18" height="2.4" fill="currentColor"/><rect x="7" y="15" width="13" height="2.4" fill="currentColor"/><rect x="7" y="20" width="8" height="2.4" fill="currentColor"/></svg><span data-brand>NORDGRUND</span></span>
+    <span class="logo" style="color:#fff"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="5.5" fill="none" stroke="currentColor"/><rect x="7" y="10" width="18" height="2.4" fill="currentColor"/><rect x="7" y="15" width="13" height="2.4" fill="currentColor"/><rect x="7" y="20" width="8" height="2.4" fill="currentColor"/></svg><span data-brand>Median</span></span>
     <span class="loader-bar"></span>
   </div>
 </div>
@@ -514,7 +563,7 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
   <div class="container hdr-in">
     <a class="logo" href="#start" data-i18n-attr="aria-label:logo_label" aria-label="Zur Startseite">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="5.5" fill="none" stroke="currentColor"/><rect x="7" y="10" width="18" height="2.4" fill="currentColor"/><rect x="7" y="15" width="13" height="2.4" fill="currentColor"/><rect x="7" y="20" width="8" height="2.4" fill="currentColor"/></svg>
-      <span><span data-brand>NORDGRUND</span><small data-i18n="logo_sub">Tief- &amp; Straßenbau</small></span>
+      <span><span data-brand>Median</span><small data-i18n="logo_sub">Tief- &amp; Straßenbau</small></span>
     </a>
     <nav class="nav" data-i18n-attr="aria-label:nav_label" aria-label="Hauptnavigation">
       <ul>
@@ -561,7 +610,8 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
   <div class="hero-in" data-parallax="-0.3">
     <div class="container grid">
       <div class="col-6">
-        <h1 class="t-display" data-split data-i18n="hero_title">Wir bereiten den Grund, auf dem andere bauen.</h1>
+        <!-- H1 carries the brand + core keywords (what Google matches for "Median" / "Median Bau"); the display line keeps the original look. -->
+        <h1><span class="t-cap hero-kick fade" data-i18n="hero_kick">Median Bau GmbH · Erdbau, Tiefbau &amp; Straßenbau in Wiesbaden</span><span class="t-display" data-split data-i18n="hero_title">Wir bereiten den Grund, auf dem andere bauen.</span></h1>
         <a class="btn-arrow hero-btn" href="#leistungen"><span data-i18n="hero_cta">Leistungen entdecken</span></a>
       </div>
       <div class="col-3 start-10 hero-meta t-cap fade" style="--d:1.1s">
@@ -574,7 +624,7 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
     <img src="assets/img/hero-machine.webp" srcset="assets/img/hero-machine.webp 1x, assets/img/hero-machine@2x.webp 2x" width="1128" height="941" fetchpriority="high" decoding="async"
          data-i18n-attr="alt:hero_alt" alt="Kompaktbagger aus dem eigenen Maschinenpark">
   </div></div>
-  <div class="wordmark" aria-hidden="true"><span class="wm" id="wordmark">NORDGRUND</span></div>
+  <div class="wordmark" aria-hidden="true"><span class="wm" id="wordmark">Median</span></div>
 </section>
 
 <!-- ============================== INTRO ============================== -->
@@ -745,7 +795,7 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
     <div class="col-5 start-8 about-r">
       <div>
         <h2 class="t-h2" data-split data-i18n="about_title">Ein Familienunternehmen mit {years} Jahren Erfahrung im Boden.</h2>
-        <p class="t-body muted mt fade" data-i18n="about_text">Gegründet {founded} mit einem Bagger und einem Lkw, heute {staff} Menschen aus elf Nationen. Inhabergeführt, mit kurzen Entscheidungswegen und einem festen Bauleiter für jedes Projekt.</p>
+        <p class="t-body muted mt fade" data-i18n="about_text">{legal} wurde {founded} gegründet – mit einem Bagger und einem Lkw. Heute arbeiten hier {staff} Menschen aus elf Nationen. Inhabergeführt, mit kurzen Entscheidungswegen und einem festen Bauleiter für jedes Projekt.</p>
         <a class="btn-arrow fade" href="#kontakt"><span data-i18n="about_cta">Lernen Sie uns kennen</span></a>
       </div>
       <div class="fade">
@@ -870,7 +920,7 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
   <div class="container">
     <div class="grid">
       <div class="col-3 ftr-brand">
-        <span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="5.5" fill="none" stroke="currentColor"/><rect x="7" y="10" width="18" height="2.4" fill="currentColor"/><rect x="7" y="15" width="13" height="2.4" fill="currentColor"/><rect x="7" y="20" width="8" height="2.4" fill="currentColor"/></svg><span data-brand>NORDGRUND</span></span>
+        <span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="5.5" fill="none" stroke="currentColor"/><rect x="7" y="10" width="18" height="2.4" fill="currentColor"/><rect x="7" y="15" width="13" height="2.4" fill="currentColor"/><rect x="7" y="20" width="8" height="2.4" fill="currentColor"/></svg><span data-brand>Median</span></span>
         <p data-i18n="ftr_tag">Erdbau, Baugruben, Kanalbau, Erschließung und Asphalt aus einer Hand.</p>
       </div>
       <nav class="col-2 start-5" data-i18n-attr="aria-label:nav_services" aria-label="Leistungen"><h2 data-i18n="nav_services">Leistungen</h2><ul id="ftrServices"></ul></nav>
@@ -893,7 +943,7 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
       </div>
     </div>
     <div class="ftr-bottom">
-      <span>© <span id="year"></span> <span data-legal-name>NORDGRUND Bau GmbH</span></span>
+      <span>© <span id="year"></span> <span data-legal-name>Median Bau GmbH</span></span>
       <ul>
         <li><button type="button" class="link-u" data-action="legal" data-doc="imprint" data-i18n="ftr_imprint">Impressum</button></li>
         <li><button type="button" class="link-u" data-action="legal" data-doc="privacy" data-i18n="ftr_privacy">Datenschutz</button></li>
@@ -927,15 +977,17 @@ select.field{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 5
    CONFIG – replace all placeholder company data here (single source of truth)
    ========================================================================= */
 const CONFIG = {
-  brand: 'NORDGRUND',
-  legalName: 'NORDGRUND Bau GmbH',
+  brand: 'Median',                  // shown in capitals by CSS (logo + hero wordmark)
+  legalName: 'Median Bau GmbH',
+  /* Production URL (with trailing slash). Also hard-coded in <head>, robots.txt and sitemap.xml. */
+  siteUrl: 'https://www.median-bau.de/',
   founded: 1998,
   staff: 85,
   phone: '+49 611 000 000',          // placeholder
   emergency: '+49 171 000 0000',     // placeholder (24/7 standby)
-  email: 'info@nordgrund-bau.de',    // placeholder
-  tenderEmail: 'ausschreibung@nordgrund-bau.de',
-  jobsEmail: 'karriere@nordgrund-bau.de',
+  email: 'info@median-bau.de',    // placeholder
+  tenderEmail: 'ausschreibung@median-bau.de',
+  jobsEmail: 'karriere@median-bau.de',
   street: 'Musterstraße 12', zip: '65189', city: 'Wiesbaden',
   region: { de: 'Rhein-Main', en: 'the Rhine-Main region' },
   radius: 80,
@@ -1151,6 +1203,7 @@ const EN = {
   skip: 'Skip to content', logo_label: 'Back to top', logo_sub: 'Civil & road works', nav_label: 'Main navigation',
   nav_services: 'Services', nav_projects: 'Projects', nav_fleet: 'Machines', nav_about: 'Company', nav_careers: 'Careers', nav_contact: 'Contact',
   nav_quality: 'Certificates', nav_faq: 'FAQ', lang_label: 'Language', menu: 'Menu', cta_request: 'Request a project', cta_offer: 'Request a quote',
+  hero_kick: '{legal} · Earthworks, civil &amp; road works in {city}',
   hero_title: 'We prepare the ground others build on.', hero_cta: 'Discover our services',
   hero_meta1: 'Earthworks · Excavation pits · Sewers · Site development · Asphalt',
   hero_meta2: 'Since {founded} in {region} – with our own fleet and {staff} employees.',
@@ -1185,7 +1238,7 @@ const EN = {
   job_apply: 'Apply', job_subject: 'Application',
   about_alt: 'Excavation pit with timber shoring in front of a new residential quarter',
   about_title: 'A family business with {years} years of experience in the ground.',
-  about_text: 'Founded in {founded} with one excavator and one truck – today {staff} people from eleven nations. Owner-managed, with short decision paths and one dedicated site manager for every project.',
+  about_text: '{legal} was founded in {founded} with one excavator and one truck – today {staff} people from eleven nations. Owner-managed, with short decision paths and one dedicated site manager for every project.',
   about_cta: 'Get to know us',
   sus_title: 'Building sustainably means: driving less, reusing more.',
   sus_text: 'We return over 70 % of excavated soil to the cycle – as backfill, in landscaping or via certified processing. New machines meet emission stage V.',
@@ -1219,6 +1272,7 @@ const EN = {
 };
 /* German-only strings that are not in the HTML */
 const DE_EXTRA = {
+  hero_kick: '{legal} · Erdbau, Tiefbau &amp; Straßenbau in {city}',
   svc_more: 'Details', filter_all: 'Alle', fleet_th: 'Gerät|Klasse|Anzahl|Besonderheit',
   avail_available: 'Verfügbar', avail_in_use: 'Im Einsatz', avail_on_request: 'Auf Anfrage',
   map_label: 'Karte des Einsatzgebiets: {radius} km rund um {city}', map_hq: 'Hauptsitz',
@@ -1306,10 +1360,10 @@ function applyStatic() {
   });
   $$('[data-action="lang"]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   document.documentElement.lang = lang;
-  document.title = lang === 'en' ? `${CONFIG.legalName} – Earthworks, civil works, sewers & asphalt` : `${CONFIG.legalName} – Erdbau, Tiefbau, Kanalbau & Asphalt`;
+  document.title = lang === 'en' ? `${CONFIG.legalName} – Earthworks, civil works & asphalt in ${CONFIG.city}` : `${CONFIG.legalName} – Erdbau, Tiefbau & Asphalt in ${CONFIG.city}`;
   $('meta[name="description"]').content = lang === 'en'
-    ? `${CONFIG.legalName}: earthworks, excavation pits, sewer and utility construction, site development, road and asphalt works. Own fleet, pre-qualified, on schedule.`
-    : `${CONFIG.legalName}: Erdarbeiten, Baugruben, Kanal- und Leitungsbau, Erschließung, Straßen- und Asphaltbau. Eigener Maschinenpark, präqualifiziert, termintreu.`;
+    ? `${CONFIG.legalName} from ${CONFIG.city}: earthworks, excavation pits, sewer and utility construction, site development, road and asphalt works in ${L(CONFIG.region)}. Own fleet, on schedule.`
+    : `${CONFIG.legalName} aus ${CONFIG.city}: Erdarbeiten, Baugruben, Kanal- und Leitungsbau, Erschließung, Straßen- und Asphaltbau im ${L(CONFIG.region)}-Gebiet. Eigener Maschinenpark, termintreu.`;
 }
 
 /* ---------- Renderers ---------- */
@@ -1430,7 +1484,11 @@ function renderFormOptions() {
 function injectJsonLd() {
   $$('script[data-ld]').forEach(s => s.remove());
   const org = {
-    '@context': 'https://schema.org', '@type': 'GeneralContractor', name: CONFIG.legalName, telephone: CONFIG.phone, email: CONFIG.email,
+    /* Same @id as the static block in <head>, so Google merges both into one entity. */
+    '@context': 'https://schema.org', '@type': 'GeneralContractor', '@id': CONFIG.siteUrl + '#organization',
+    name: CONFIG.legalName, alternateName: [CONFIG.brand, CONFIG.brand + ' Bau'], url: CONFIG.siteUrl,
+    logo: CONFIG.siteUrl + 'assets/logo-512.png', image: CONFIG.siteUrl + 'assets/img/og-image.jpg',
+    telephone: CONFIG.phone, email: CONFIG.email,
     foundingDate: String(CONFIG.founded), numberOfEmployees: CONFIG.staff,
     address: { '@type': 'PostalAddress', streetAddress: CONFIG.street, postalCode: CONFIG.zip, addressLocality: CONFIG.city, addressCountry: 'DE' },
     areaServed: CONFIG.cities.map(c => ({ '@type': 'City', name: c.n })),
@@ -1448,13 +1506,13 @@ function injectJsonLd() {
 function splitEl(el) {
   const txt = el.dataset.txt ?? el.textContent.trim();
   el.dataset.txt = txt;
-  el.setAttribute('aria-label', txt);
-  if (RM) { el.textContent = txt; el.classList.add('is-split'); el.removeAttribute('aria-label'); return; }
+  if (RM) { el.textContent = txt; el.classList.add('is-split'); return; }
   el.innerHTML = txt.split(/\s+/).map(w => `<span class="w">${esc(w)}</span>`).join(' ');
   const lines = []; let cur = [], top = null;
   $$('.w', el).forEach(w => { const tp = w.offsetTop; if (top !== null && Math.abs(tp - top) > 4) { lines.push(cur); cur = []; } cur.push(w.textContent); top = tp; });
   if (cur.length) lines.push(cur);
-  el.innerHTML = lines.map((l, i) => `<span class="ln" aria-hidden="true"><span style="--i:${i}">${esc(l.join(' '))}</span></span>`).join('');
+  /* Visual lines are aria-hidden; one sr-only copy keeps the full sentence readable (aria-label is ignored on plain spans). */
+  el.innerHTML = lines.map((l, i) => `<span class="ln" aria-hidden="true"><span style="--i:${i}">${esc(l.join(' '))}</span></span>`).join('') + `<span class="sr-only">${esc(txt)}</span>`;
   el.classList.add('is-split');
 }
 const splitAll = () => $$('[data-split]').forEach(splitEl);
